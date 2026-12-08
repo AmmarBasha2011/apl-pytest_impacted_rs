@@ -1,0 +1,20 @@
+{
+  "name": "pytest_impacted_rs",
+  "package": "pytest-impacted-rs",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_impacted_rs — مكتبة pytest_impacted_rs للغة APL للغة APL",
+  "description": "مكتبة pytest_impacted_rs للغة APL. كلمات عربية للغة APL تلف حزمة pytest_impacted_rs.",
+  "entry": "pytest_impacted_rs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-impacted-rs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_impacted_rs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_impacted_rs"
+}
